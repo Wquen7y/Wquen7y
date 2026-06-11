@@ -1,17 +1,17 @@
-# Hey, ben Emirhan! 👋
+# Hey, I'm Emir! 👋
 
-### 👨‍💻 Hakkımda
-Ben yazılım dünyasında ve sunucu yönetiminde kendimi geliştirmeye odaklanmış bir öğrenciyim. Şu sıralar arka plan mantığını kavramak ve güçlü uygulamalar geliştirmek için **Java** ve web dünyasının kalbi olan **JavaScript** dillerine yoğunlaşmış durumdayım.
+### 👨‍💻 About Me
+I'm a student focused on self-improvement in software development and server management. Currently, I'm diving deep into **Java** to understand backend logic and **JavaScript**, the heart of the web, to build powerful applications.
 
-- 🚀 Şu anda kendimi geliştiriyorum: **Java & JavaScript**
-- 🎮 **Hestia Network** Minecraft sunucusunun kurucusuyum ve aktif olarak plugin/sistem yönetimini yapıyorum.
-- 🖨️ Boş zamanlarımda 3D modelleme/baskı (Creality Ender 3 V3 SE) ile ilgileniyorum.
-- 📚 11. Sınıf öğrencisiyim, yeni teknolojiler öğrenmeye bayılıyorum.
-- 💬 Benimle iletişim kurmak istersen Discord üzerinden ulaşabilirsin!
+- 🚀 Currently learning: **Java & JavaScript**
+- 🎮 Developing Minecraft servers and actively managing plugins/systems.
+- 🖨️ Interested in 3D modeling and printing (Creality Ender 3 V3 SE) in my free time.
+- 📚 11th-grade student, passionate about exploring new technologies.
+- 💬 Feel free to reach out to me via Discord!
 
 ---
 
-### 📊 GitHub İstatistiklerim
+### 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Wquen7y&show_icons=true&theme=tokyonight&include_all_commits=true" alt="Emirhan's GitHub Stats" />
@@ -19,10 +19,10 @@ Ben yazılım dünyasında ve sunucu yönetiminde kendimi geliştirmeye odaklanm
 
 ---
 
-### 🚀 Öğrendiğim ve Kullandığım Teknolojiler
+### 🚀 Technologies & Skills
 
 ```diff
-+ Java [Öğreniliyor / Sunucu Eklentileri & Core]
-+ JavaScript [Öğreniliyor / Temel & Bot Geliştirme]
-+ PHP [Temel / Web Geliştirme]
-+ HTML & CSS [Orta]
++ Java [Learning / Server Plugins & Core]
++ JavaScript [Learning / Basics & Bot Development]
++ PHP [Basics / Web Development]
++ HTML & CSS [Intermediate]
